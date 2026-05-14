@@ -7,7 +7,7 @@ const rl = readline.createInterface({
   output: process.stdout,
 });
 
-const calculate = (num1: number, num2: number, operator: string): number | null => {
+export const calculate = (num1: number, num2: number, operator: string): number | null => {
   switch (operator) {
     case '+':
       return num1 + num2;
